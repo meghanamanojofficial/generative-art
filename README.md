@@ -1,3 +1,2 @@
 # generative-art
-
-One-line goal.
+![spirograph](outputs/spiro_13_5_9.png)
